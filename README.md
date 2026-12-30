@@ -72,3 +72,11 @@ Direct links to English product briefs hosted on `www.shpcm.com`:
 - **Certifications & Patents:** ISO 9001:2015 (`UQ241640R0`), EU RoHS 2.0 (`BC202104143R`, six tested models only), Patents `CN 113690530 B`, `CN 215816237 U`, `CN 216055053 U`. Finished-pack compliance (UN38.3, IEC 62619, UL 1973, CE, EU Battery Regulation 2023/1542) must be tested and certified at the battery pack or end-product level.
 - **Standard shipment lead time:** 15 days (custom PCB development and large-volume schedules are confirmed in the order agreement).
 - **Warranty:** 1 year (project-specific terms are confirmed in the order agreement).
+
+---
+
+## Related Repositories
+
+- [ess-inverter-can-rs485-protocols](https://github.com/saihang-bms/ess-inverter-can-rs485-protocols) — 21 CAN/RS485 inverter protocols across 16 brands for 0958/0977, 15-pack parallel & 5 A charge-limit rules
+- [lifepo4-bms-wiring-and-troubleshooting](https://github.com/saihang-bms/lifepo4-bms-wiring-and-troubleshooting) — wiring diagram index for 24 models, SH926S/SH926H display wiring order & 6-symptom troubleshooting
+- [SaiHang BMS GitHub profile](https://github.com/saihang-bms)
